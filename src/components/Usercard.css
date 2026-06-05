@@ -1,0 +1,100 @@
+#sid {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 30px;
+    width: 350px;
+    height: 560px;
+    border: 1px;
+    border-radius: 25px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.479);
+    border: 1px solid black;
+}
+
+button{
+    width: 20px;
+    height: 20px;
+    padding: 5px 5px;
+    justify-items: center;
+}
+
+.isiconten{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: max-content;
+}
+
+#lif{
+    height: 33px;
+    width: 33px;
+}
+
+h2 {
+    font-size: 15px;
+}
+p{
+    font-size: 11px;
+}
+hr {
+    height: 1px;
+    background: #00000085;
+    border-radius: 20px
+}
+
+#identyty{
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+button {
+    margin-top: 30px;
+    margin-left: 10px;
+
+    align-items: center;
+    cursor: pointer;
+    border: none;
+
+    transition:
+      background-color 0.4s ease,
+      transform 0.3s ease,
+      box-shadow 0.4s ease;
+}
+
+
+.liked {
+
+    transform: scale(1.1);
+}
+.follow {
+
+    transform: scale(1.1);
+}
+
+
+#btndiv{
+    display: flex;
+    flex-direction: column;
+}
+
+#space{
+    padding-top: 20px;
+    justify-items: center;
+}
+
+#pemisahbtnreel{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#abc{
+    height: 300px;
+    width: 300px;
+}
+
+#ab{
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
